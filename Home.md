@@ -27,21 +27,22 @@ Looking at the features selection based on highest Adjusted R squared:
 
  coef(reg.model, max.adjR)
 
-**   (Intercept)         iyear        imonth      extended       country        region     doubtterr      multiple**
+**(Intercept)         iyear        imonth      extended       country        region     doubtterr      multiple**
 
  1.453921e+01 -6.797289e-03 -1.275971e-03 -4.361199e-02 -2.124055e-04  1.353064e-02  3.851092e-02  1.458877e-02
 
-**      suicide   attacktype1       claimed     weaptype1  weapsubtype1         nkill       nkillus        nwound**
+**suicide   attacktype1       claimed     weaptype1  weapsubtype1         nkill       nkillus        nwound**
 
 -5.733472e-02  5.950978e-02  1.409924e-02 -2.568232e-02 -3.589514e-03  5.944115e-03  2.243717e-02 -3.727316e-04
 
-**     property     ishostkid    corp.index   gname.index target1.index**
+**property     ishostkid    corp.index   gname.index target1.index**
 
 -3.172962e-03 -3.209989e-02 -8.390188e-06  1.552925e-04 -2.156886e-06
 
+
 AIC returns the same features, however BIC returns these:
 
-**   (Intercept)         iyear       country        region     doubtterr       suicide   attacktype1       claimed**
+**(Intercept)         iyear       country        region     doubtterr       suicide   attacktype1       claimed**
 
  1.329242e+01 -6.182874e-03 -2.139940e-04  1.319593e-02  3.966771e-02 -5.740017e-02  5.792416e-02  1.467604e-02
 
