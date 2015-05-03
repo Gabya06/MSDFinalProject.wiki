@@ -2,23 +2,23 @@ Welcome to the MSDFinalProject wiki!
 
 ##Steps taken to clean data so far:
 
-###1) Look only at top 6 countries of interest: Iraq, Pakistan, Afghanistan, India, Philippines and United States - These make up ~65% of entire dataset
+1) Look only at top 6 countries of interest: Iraq, Pakistan, Afghanistan, India, Philippines and United States - These make up ~65% of entire dataset
 
-###2) Remove columns where there are more than half the rows with NA
+2) Remove columns where there are more than half the rows with NA
 
-###3) Remove columns with "_txt" since these are coded numerically
+3) Remove columns with "_txt" since these are coded numerically
 
-###4) Remove other columns with detailed location information or characters:
+4) Remove other columns with detailed location information or characters:
 "eventid", "provstate", "city","latitude","longitude","specificity",
 "location","summary","targsubtype1","motive","weapdetail","propcomment","scite1","scite2","dbsource"
 
-###5) Of the columns that include international information, remove those where more than half the rows are missing or incomplete:
+5) Of the columns that include international information, remove those where more than half the rows are missing or incomplete:
 "INT_LOG","INT_IDEO","INT_ANY"
 
-###6) Assign numeric values to gname (Perpetrator Group Name), corp1 (corporate entity/government agency that was targeted) and target1
+6) Assign numeric values to gname (Perpetrator Group Name), corp1 (corporate entity/government agency that was targeted) and target1
 (Specific person, building, installation, targeted) and remove the columns with corresponding character information.
 
-###7) Rearrange columns so that the label "Success" is at far right
+7) Rearrange columns so that the label "Success" is at far right
 
 ##Perform subset selection using regsubsets from leaps package:
 1) using 20 features:
